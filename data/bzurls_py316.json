@@ -47,6 +47,10 @@
     "urls": [],
     "summaries": []
   },
+  "coin-or-HiGHS": {
+    "urls": [],
+    "summaries": []
+  },
   "collectd": {
     "urls": [
       "https://bugzilla.redhat.com/show_bug.cgi?id=2440548"
@@ -295,14 +299,6 @@
       "python-astroid fails to build with Python 3.16: test_oserror: AssertionError: assert False where False = isinstance(Uninferable, <class 'astroid.nodes.node_classes.Const'>)"
     ]
   },
-  "python-asyncssh": {
-    "urls": [
-      "https://bugzilla.redhat.com/show_bug.cgi?id=2584123"
-    ],
-    "summaries": [
-      "python-asyncssh fails to build with Python 3.16: AssertionError: 'scp: one of the following arguments is required: -f, -t\\n' != 'scp: one of the arguments -f -t is required\\n'"
-    ]
-  },
   "python-backrefs": {
     "urls": [],
     "summaries": []
@@ -375,10 +371,6 @@
       "python-demjson fails to build with Python 3.16: testEncodeStringRawUnicode fails"
     ]
   },
-  "python-discovery": {
-    "urls": [],
-    "summaries": []
-  },
   "python-django-cacheops": {
     "urls": [],
     "summaries": []
@@ -392,6 +384,10 @@
     ]
   },
   "python-et_xmlfile": {
+    "urls": [],
+    "summaries": []
+  },
+  "python-eval-type-backport": {
     "urls": [],
     "summaries": []
   },
@@ -468,12 +464,8 @@
     "summaries": []
   },
   "python-kajiki": {
-    "urls": [
-      "https://bugzilla.redhat.com/show_bug.cgi?id=2576593"
-    ],
-    "summaries": [
-      "python-kajiki fails to build with Python 3.16: test_parser: xml.parsers.expat.ExpatError: duplicate attribute: line 1, column 36"
-    ]
+    "urls": [],
+    "summaries": []
   },
   "python-litellm-proxy-extras": {
     "urls": [],
@@ -644,10 +636,6 @@
     "summaries": []
   },
   "python-pytest-cid": {
-    "urls": [],
-    "summaries": []
-  },
-  "python-pytest-env": {
     "urls": [],
     "summaries": []
   },
@@ -888,8 +876,12 @@
     "summaries": []
   },
   "tito": {
-    "urls": [],
-    "summaries": []
+    "urls": [
+      "https://bugzilla.redhat.com/show_bug.cgi?id=2586091"
+    ],
+    "summaries": [
+      "tito: FTBFS in Fedora Rawhide: test_colors - termios.error: (25, 'Inappropriate ioctl for device')"
+    ]
   },
   "trademgen": {
     "urls": [],
