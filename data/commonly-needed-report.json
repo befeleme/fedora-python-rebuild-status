@@ -20,10 +20,17 @@
     },
     {
       "component": "python-yarl",
-      "count": 83,
+      "count": 84,
       "blocked_by": [
         "python-pydantic",
         "python-pydantic-core"
+      ]
+    },
+    {
+      "component": "python-aiohttp",
+      "count": 80,
+      "blocked_by": [
+        "python-yarl"
       ]
     },
     {
@@ -31,13 +38,6 @@
       "count": 79,
       "blocked_by": [
         "python-astroid"
-      ]
-    },
-    {
-      "component": "python-aiohttp",
-      "count": 79,
-      "blocked_by": [
-        "python-yarl"
       ]
     },
     {
@@ -129,7 +129,7 @@
     },
     {
       "component": "python-cloudpickle",
-      "count": 46,
+      "count": 45,
       "blocked_by": [
         "python-tornado"
       ]
@@ -817,16 +817,16 @@
   "dependency_loops": [
     [
       "python-itemadapter",
-      "python-itemloaders",
-      "python-itemadapter"
-    ],
-    [
-      "python-itemadapter",
       "python-itemadapter"
     ],
     [
       "python-itemadapter",
       "python-scrapy",
+      "python-itemadapter"
+    ],
+    [
+      "python-itemadapter",
+      "python-itemloaders",
       "python-itemadapter"
     ]
   ]
