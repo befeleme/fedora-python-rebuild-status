@@ -1,29 +1,23 @@
 {
   "most_commonly_needed": [
     {
-      "component": "python-pydantic-core",
-      "count": 133,
+      "component": "python-pydantic",
+      "count": 135,
       "blocked_by": [
         "python-asttokens",
-        "python-inline-snapshot"
-      ]
-    },
-    {
-      "component": "python-pydantic",
-      "count": 132,
-      "blocked_by": [
         "python-cloudpickle",
         "python-dns",
         "python-email-validator",
-        "python-pydantic-core"
+        "python-inline-snapshot",
+        "python-pydantic",
+        "python-time-machine"
       ]
     },
     {
       "component": "python-yarl",
       "count": 84,
       "blocked_by": [
-        "python-pydantic",
-        "python-pydantic-core"
+        "python-pydantic"
       ]
     },
     {
@@ -129,7 +123,7 @@
     },
     {
       "component": "python-cloudpickle",
-      "count": 45,
+      "count": 46,
       "blocked_by": [
         "python-tornado"
       ]
@@ -153,7 +147,7 @@
     },
     {
       "component": "python-dns",
-      "count": 43,
+      "count": 44,
       "blocked_by": [
         "python-httpcore",
         "python-httpx"
@@ -161,11 +155,10 @@
     },
     {
       "component": "python-fsspec",
-      "count": 42,
+      "count": 43,
       "blocked_by": [
         "ipython",
         "jupyterlab",
-        "libarrow",
         "python-aiohttp",
         "python-arrow",
         "python-asttokens",
@@ -203,6 +196,17 @@
       ]
     },
     {
+      "component": "python-mpmath",
+      "count": 38,
+      "blocked_by": [
+        "ipython",
+        "python-asttokens",
+        "python-jedi",
+        "python-parso",
+        "python-stack-data"
+      ]
+    },
+    {
       "component": "python-openstackdocstheme",
       "count": 38,
       "blocked_by": [
@@ -224,17 +228,6 @@
       "count": 37
     },
     {
-      "component": "python-mpmath",
-      "count": 37,
-      "blocked_by": [
-        "ipython",
-        "python-asttokens",
-        "python-jedi",
-        "python-parso",
-        "python-stack-data"
-      ]
-    },
-    {
       "component": "python-ipykernel",
       "count": 36,
       "blocked_by": [
@@ -252,15 +245,8 @@
       ]
     },
     {
-      "component": "python-arrow",
-      "count": 35,
-      "blocked_by": [
-        "python-dateparser"
-      ]
-    },
-    {
       "component": "sympy",
-      "count": 34,
+      "count": 35,
       "blocked_by": [
         "antlr4-project",
         "ipython",
@@ -270,6 +256,13 @@
         "python-mpmath",
         "python-parso",
         "python-stack-data"
+      ]
+    },
+    {
+      "component": "python-arrow",
+      "count": 34,
+      "blocked_by": [
+        "python-dateparser"
       ]
     },
     {
@@ -331,6 +324,16 @@
       ]
     },
     {
+      "component": "python-truststore",
+      "count": 31,
+      "blocked_by": [
+        "python-aiohttp",
+        "python-httpcore",
+        "python-httpx",
+        "python-yarl"
+      ]
+    },
+    {
       "component": "python-keystoneauth1",
       "count": 30,
       "blocked_by": [
@@ -341,16 +344,6 @@
         "python-oslo-i18n",
         "python-oslo-utils",
         "python-stestr"
-      ]
-    },
-    {
-      "component": "python-truststore",
-      "count": 30,
-      "blocked_by": [
-        "python-aiohttp",
-        "python-httpcore",
-        "python-httpx",
-        "python-yarl"
       ]
     },
     {
@@ -389,7 +382,7 @@
     },
     {
       "component": "python-httpx2",
-      "count": 27,
+      "count": 28,
       "blocked_by": [
         "python-dunamai",
         "python-socksio",
@@ -517,9 +510,32 @@
       "component": "python-scikit-learn",
       "count": 20,
       "unresolvable": true
+    },
+    {
+      "component": "python-starlette",
+      "count": 20,
+      "blocked_by": [
+        "python-httpcore",
+        "python-httpx",
+        "python-httpx2",
+        "python-truststore"
+      ]
     }
   ],
   "most_commonly_last_blocking": [
+    {
+      "component": "python-pydantic",
+      "count": 36,
+      "blocked_by": [
+        "python-asttokens",
+        "python-cloudpickle",
+        "python-dns",
+        "python-email-validator",
+        "python-inline-snapshot",
+        "python-pydantic",
+        "python-time-machine"
+      ]
+    },
     {
       "component": "python-msrest",
       "count": 25,
@@ -530,7 +546,7 @@
     },
     {
       "component": "python-twisted",
-      "count": 19,
+      "count": 20,
       "blocked_by": [
         "python-httpcore",
         "python-httpx"
@@ -554,7 +570,7 @@
     },
     {
       "component": "python-psycopg3",
-      "count": 6,
+      "count": 7,
       "blocked_by": [
         "python-shapely"
       ]
@@ -646,23 +662,9 @@
     {
       "component": "python-pytest-qt",
       "count": 3
-    },
-    {
-      "component": "python-orjson",
-      "count": 3,
-      "blocked_by": [
-        "python-pendulum"
-      ]
     }
   ],
   "most_commonly_last_blocking_combinations": [
-    {
-      "components": [
-        "python-pydantic",
-        "python-pydantic-core"
-      ],
-      "count": 36
-    },
     {
       "components": [
         "python-aiohttp",
@@ -723,8 +725,7 @@
       "components": [
         "python-httpcore",
         "python-httpx",
-        "python-pydantic",
-        "python-pydantic-core"
+        "python-pydantic"
       ],
       "count": 6
     },
@@ -772,8 +773,7 @@
     {
       "components": [
         "python-eth-utils",
-        "python-pydantic",
-        "python-pydantic-core"
+        "python-pydantic"
       ],
       "count": 5
     },
@@ -812,9 +812,22 @@
         "python-s3transfer"
       ],
       "count": 3
+    },
+    {
+      "components": [
+        "python-httpcore",
+        "python-httpx",
+        "python-starlette"
+      ],
+      "count": 3
     }
   ],
   "dependency_loops": [
+    [
+      "python-itemadapter",
+      "python-scrapy",
+      "python-itemadapter"
+    ],
     [
       "python-itemadapter",
       "python-itemadapter"
@@ -822,11 +835,6 @@
     [
       "python-itemadapter",
       "python-itemloaders",
-      "python-itemadapter"
-    ],
-    [
-      "python-itemadapter",
-      "python-scrapy",
       "python-itemadapter"
     ]
   ]
