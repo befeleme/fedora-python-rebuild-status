@@ -90,18 +90,9 @@
       ]
     },
     {
-      "component": "python-cliff",
-      "count": 57,
-      "blocked_by": [
-        "python-cliff",
-        "python-stestr"
-      ]
-    },
-    {
       "component": "python-stestr",
       "count": 53,
       "blocked_by": [
-        "python-cliff",
         "python-ddt"
       ]
     },
@@ -217,7 +208,6 @@
       "component": "python-oslo-i18n",
       "count": 37,
       "blocked_by": [
-        "python-cliff",
         "python-dulwich",
         "python-openstackdocstheme",
         "python-stestr"
@@ -314,7 +304,6 @@
       "component": "python-oslo-utils",
       "count": 32,
       "blocked_by": [
-        "python-cliff",
         "python-ddt",
         "python-dulwich",
         "python-openstackdocstheme",
@@ -337,7 +326,6 @@
       "component": "python-keystoneauth1",
       "count": 30,
       "blocked_by": [
-        "python-cliff",
         "python-dulwich",
         "python-openstackdocstheme",
         "python-oslo-config",
@@ -396,7 +384,6 @@
       "component": "python-oslo-config",
       "count": 27,
       "blocked_by": [
-        "python-cliff",
         "python-debtcollector",
         "python-dulwich",
         "python-openstackdocstheme",
@@ -424,7 +411,6 @@
       "component": "python-oslo-serialization",
       "count": 26,
       "blocked_by": [
-        "python-cliff",
         "python-dulwich",
         "python-openstackdocstheme",
         "python-oslo-i18n",
@@ -443,7 +429,6 @@
       "component": "python-debtcollector",
       "count": 25,
       "blocked_by": [
-        "python-cliff",
         "python-dulwich",
         "python-openstackdocstheme",
         "python-stestr"
@@ -453,7 +438,6 @@
       "component": "python-openstacksdk",
       "count": 24,
       "blocked_by": [
-        "python-cliff",
         "python-keystoneauth1",
         "python-oslo-config",
         "python-oslo-i18n",
@@ -520,6 +504,32 @@
         "python-httpx2",
         "python-truststore"
       ]
+    },
+    {
+      "component": "python-jupyter-server",
+      "count": 20,
+      "blocked_by": [
+        "ipython",
+        "python-arrow",
+        "python-asttokens",
+        "python-ipykernel",
+        "python-isoduration",
+        "python-jedi",
+        "python-jupyter-client",
+        "python-jupyter-events",
+        "python-jupyter-server",
+        "python-jupyter-server-terminals",
+        "python-nbclient",
+        "python-nbconvert",
+        "python-nest-asyncio",
+        "python-parso",
+        "python-pytest-jupyter",
+        "python-rfc3339-validator",
+        "python-stack-data",
+        "python-terminado",
+        "python-tornado",
+        "python-zmq"
+      ]
     }
   ],
   "most_commonly_last_blocking": [
@@ -567,6 +577,13 @@
     {
       "component": "glade",
       "count": 7
+    },
+    {
+      "component": "python-stestr",
+      "count": 7,
+      "blocked_by": [
+        "python-ddt"
+      ]
     },
     {
       "component": "python-psycopg3",
@@ -658,10 +675,6 @@
       "component": "grpc",
       "count": 3,
       "unresolvable": true
-    },
-    {
-      "component": "python-pytest-qt",
-      "count": 3
     }
   ],
   "most_commonly_last_blocking_combinations": [
@@ -707,14 +720,6 @@
     },
     {
       "components": [
-        "python-cliff",
-        "python-stestr"
-      ],
-      "count": 7
-    },
-    {
-      "components": [
-        "python-cliff",
         "python-dulwich",
         "python-openstackdocstheme",
         "python-stestr"
@@ -820,14 +825,17 @@
         "python-starlette"
       ],
       "count": 3
+    },
+    {
+      "components": [
+        "python-blosc2",
+        "python-ndindex",
+        "python-tables"
+      ],
+      "count": 3
     }
   ],
   "dependency_loops": [
-    [
-      "python-itemadapter",
-      "python-scrapy",
-      "python-itemadapter"
-    ],
     [
       "python-itemadapter",
       "python-itemadapter"
@@ -835,6 +843,11 @@
     [
       "python-itemadapter",
       "python-itemloaders",
+      "python-itemadapter"
+    ],
+    [
+      "python-itemadapter",
+      "python-scrapy",
       "python-itemadapter"
     ]
   ]
