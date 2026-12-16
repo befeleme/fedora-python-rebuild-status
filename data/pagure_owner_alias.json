@@ -8748,7 +8748,8 @@
         ],
         "ax25-tools": [
             "hobbes1069",
-            "jskarvad"
+            "jskarvad",
+            "filiperosset"
         ],
         "ax86-terminus-ttf-fonts": [
             "fed500"
@@ -12296,7 +12297,7 @@
             "rjones"
         ],
         "cockatrice": [
-            "orphan"
+            "filiperosset"
         ],
         "cockpit": [
             "jelly",
@@ -13106,9 +13107,8 @@
             "orphan"
         ],
         "containernetworking-plugins": [
-            "orphan",
-            "mheon",
             "buckaroogeek",
+            "mheon",
             "jasonbrooks"
         ],
         "containers": [
@@ -18655,7 +18655,7 @@
             "melmorabity"
         ],
         "emacs-slime": [
-            "orphan"
+            "filiperosset"
         ],
         "emacs-spice-mode": [
             "sagarun"
@@ -22171,7 +22171,7 @@
             "orphan"
         ],
         "fts-rest-client": [
-            "mipatras"
+            "orphan"
         ],
         "ftxui": [
             "topazus"
@@ -25552,7 +25552,7 @@
             "petersen"
         ],
         "ghc-simple-get-opt": [
-            "orphan"
+            "petersen"
         ],
         "ghc-simple-prompt": [
             "petersen"
@@ -27960,7 +27960,7 @@
             "carlwgeorge"
         ],
         "gnome-shell-extension-kimpanel": [
-            "mochaa"
+            "orphan"
         ],
         "gnome-shell-extension-logo-menu": [
             "carlwgeorge"
@@ -31303,8 +31303,7 @@
             "orphan"
         ],
         "golang-github-goccy-yaml": [
-            "jrische",
-            "gotmax23"
+            "jrische"
         ],
         "golang-github-gocolly-colly-2": [
             "orphan"
@@ -32290,7 +32289,7 @@
             "eclipseo"
         ],
         "golang-github-jackc-pgtype": [
-            "eclipseo"
+            "orphan"
         ],
         "golang-github-jackc-pgx": [
             "orphan"
@@ -51102,6 +51101,7 @@
         ],
         "libqb": [
             "cfeist",
+            "aring",
             "fabbione",
             "chrissie"
         ],
@@ -55035,46 +55035,46 @@
             "decathorpe"
         ],
         "maui-agenda": [
-            "farchord"
+            "orphan"
         ],
         "maui-mauikit": [
-            "thunderbirdtr"
+            "orphan"
         ],
         "maui-mauikit-accounts": [
-            "farchord"
+            "orphan"
         ],
         "maui-mauikit-arca": [
-            "farchord"
+            "orphan"
         ],
         "maui-mauikit-archiver": [
-            "farchord"
+            "orphan"
         ],
         "maui-mauikit-calendar": [
-            "farchord"
+            "orphan"
         ],
         "maui-mauikit-documents": [
-            "farchord"
+            "orphan"
         ],
         "maui-mauikit-filebrowsing": [
-            "farchord"
+            "orphan"
         ],
         "maui-mauikit-imagetools": [
-            "farchord"
+            "orphan"
         ],
         "maui-mauikit-index-fm": [
-            "farchord"
+            "orphan"
         ],
         "maui-mauikit-pix": [
-            "farchord"
+            "orphan"
         ],
         "maui-mauikit-station": [
-            "farchord"
+            "orphan"
         ],
         "maui-mauikit-terminal": [
-            "farchord"
+            "orphan"
         ],
         "maui-mauikit-texteditor": [
-            "farchord"
+            "orphan"
         ],
         "maui-mauiman": [
             "fed500"
@@ -58132,7 +58132,7 @@
             "orphan"
         ],
         "mkdocs-material": [
-            "dcavalca"
+            "orphan"
         ],
         "mkdst": [
             "orphan"
@@ -68511,7 +68511,8 @@
             "jjelen"
         ],
         "openscad": [
-            "churchyard"
+            "churchyard",
+            "rineau"
         ],
         "openscad-MCAD": [
             "orphan"
@@ -97326,7 +97327,7 @@
             "limb"
         ],
         "python-logdetective": [
-            "msuchy",
+            "orphan",
             "jpodivin",
             "frostyx",
             "ttomecek",
@@ -124112,16 +124113,28 @@
         "rust-reqsign-command-execute-tokio": [
             "music"
         ],
+        "rust-reqsign-command-execute-tokio3": [
+            "music"
+        ],
         "rust-reqsign-core": [
             "music"
         ],
+        "rust-reqsign-core3": [
+            "music"
+        ],
         "rust-reqsign-file-read-tokio": [
+            "music"
+        ],
+        "rust-reqsign-file-read-tokio3": [
             "music"
         ],
         "rust-reqsign-google": [
             "music"
         ],
         "rust-reqsign-http-send-reqwest": [
+            "music"
+        ],
+        "rust-reqsign-http-send-reqwest4": [
             "music"
         ],
         "rust-reqsign-huaweicloud-obs": [
@@ -125233,7 +125246,8 @@
             "orphan"
         ],
         "rust-serial_test": [
-            "javierm"
+            "javierm",
+            "slp"
         ],
         "rust-serial_test0.5": [
             "orphan"
@@ -125246,6 +125260,9 @@
         ],
         "rust-serial_test2": [
             "salimma"
+        ],
+        "rust-serial_test3": [
+            "slp"
         ],
         "rust-serial_test_derive": [
             "javierm"
@@ -125261,6 +125278,9 @@
         ],
         "rust-serial_test_derive2": [
             "salimma"
+        ],
+        "rust-serial_test_derive3": [
+            "slp"
         ],
         "rust-service-binding": [
             "larvitz"
@@ -125283,6 +125303,7 @@
         "rust-sev": [
             "tfanelli",
             "slp",
+            "dm0",
             "crobinso",
             "berrange"
         ],
@@ -139398,6 +139419,9 @@
         "wordxtr": [
             "pnemade"
         ],
+        "workcell": [
+            "petersen"
+        ],
         "worker": [
             "filiperosset"
         ],
@@ -142458,8 +142482,8 @@
             "usebeforefree"
         ],
         "zig-srpm-macros": [
-            "sentry",
             "renich",
+            "sentry",
             "usebeforefree"
         ],
         "zikula": [
