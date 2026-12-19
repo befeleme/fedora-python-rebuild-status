@@ -1,8 +1,27 @@
 {
   "most_commonly_needed": [
     {
+      "component": "python-cffi",
+      "count": 439,
+      "prerel_abi_blocked": true
+    },
+    {
+      "component": "python-cryptography",
+      "count": 334,
+      "unresolvable": true,
+      "prerel_abi_blocked": true,
+      "blocked_by": [
+        "python-cffi"
+      ]
+    },
+    {
+      "component": "pygobject3",
+      "count": 149,
+      "prerel_abi_blocked": true
+    },
+    {
       "component": "python-pydantic",
-      "count": 135,
+      "count": 136,
       "blocked_by": [
         "python-asttokens",
         "python-cloudpickle",
@@ -14,49 +33,76 @@
       ]
     },
     {
+      "component": "dbus-python",
+      "count": 124,
+      "prerel_abi_blocked": true,
+      "blocked_by": [
+        "pygobject3"
+      ]
+    },
+    {
+      "component": "python-matplotlib",
+      "count": 114,
+      "prerel_abi_blocked": true,
+      "blocked_by": [
+        "dbus-python",
+        "pygobject3",
+        "python-cffi",
+        "python-pyqt6",
+        "python-qt5",
+        "python-wxpython4"
+      ]
+    },
+    {
       "component": "python-yarl",
-      "count": 84,
+      "count": 87,
       "blocked_by": [
         "python-pydantic"
       ]
     },
     {
       "component": "python-aiohttp",
-      "count": 80,
+      "count": 82,
       "blocked_by": [
-        "python-yarl"
+        "python-cffi",
+        "python-pycares",
+        "python-yarl",
+        "python-zlib-ng"
       ]
     },
     {
       "component": "python-asttokens",
-      "count": 79,
+      "count": 78,
       "blocked_by": [
         "python-astroid"
       ]
     },
     {
       "component": "python-httpcore",
-      "count": 75,
+      "count": 77,
       "blocked_by": [
         "python-socksio"
       ]
     },
     {
       "component": "python-httpx",
-      "count": 73,
+      "count": 75,
       "blocked_by": [
+        "python-cffi",
+        "python-cryptography",
         "python-httpcore",
         "python-socksio",
-        "python-uvicorn"
+        "python-uvicorn",
+        "python-zstandard"
       ]
     },
     {
       "component": "python-parso",
-      "count": 73
+      "count": 72
     },
     {
       "component": "python-jedi",
-      "count": 71,
+      "count": 70,
       "blocked_by": [
         "python-parso"
       ]
@@ -67,14 +113,22 @@
     },
     {
       "component": "python-stack-data",
-      "count": 62,
+      "count": 61,
       "blocked_by": [
         "python-asttokens"
       ]
     },
     {
+      "component": "python-zmq",
+      "count": 60,
+      "blocked_by": [
+        "python-gevent",
+        "python-tornado"
+      ]
+    },
+    {
       "component": "ipython",
-      "count": 61,
+      "count": 60,
       "blocked_by": [
         "python-asttokens",
         "python-jedi",
@@ -83,10 +137,31 @@
       ]
     },
     {
-      "component": "python-zmq",
-      "count": 60,
+      "component": "python-sqlalchemy",
+      "count": 58,
+      "prerel_abi_blocked": true,
       "blocked_by": [
-        "python-tornado"
+        "python-mysqlclient",
+        "python-psycopg3"
+      ]
+    },
+    {
+      "component": "python-qt5",
+      "count": 53,
+      "prerel_abi_blocked": true,
+      "blocked_by": [
+        "dbus-python"
+      ]
+    },
+    {
+      "component": "python-twisted",
+      "count": 53,
+      "blocked_by": [
+        "python-cffi",
+        "python-cryptography",
+        "python-httpcore",
+        "python-httpx",
+        "python-pynacl"
       ]
     },
     {
@@ -97,24 +172,19 @@
       ]
     },
     {
-      "component": "python-twisted",
-      "count": 52,
-      "blocked_by": [
-        "python-httpcore",
-        "python-httpx"
-      ]
-    },
-    {
       "component": "python-dulwich",
       "count": 52,
       "blocked_by": [
         "python-aiohttp",
+        "python-cffi",
+        "python-cryptography",
+        "python-pynacl",
         "python-yarl"
       ]
     },
     {
       "component": "python-cloudpickle",
-      "count": 46,
+      "count": 47,
       "blocked_by": [
         "python-tornado"
       ]
@@ -138,22 +208,29 @@
     },
     {
       "component": "python-dns",
-      "count": 44,
+      "count": 45,
       "blocked_by": [
+        "python-aioquic",
+        "python-cffi",
+        "python-cryptography",
         "python-httpcore",
         "python-httpx"
       ]
     },
     {
       "component": "python-fsspec",
-      "count": 43,
+      "count": 44,
       "blocked_by": [
         "ipython",
         "jupyterlab",
+        "libarrow",
         "python-aiohttp",
+        "python-argon2-cffi-bindings",
         "python-arrow",
         "python-asttokens",
+        "python-cffi",
         "python-cloudpickle",
+        "python-cryptography",
         "python-dask",
         "python-distributed",
         "python-fsspec",
@@ -176,6 +253,8 @@
         "python-numcodecs",
         "python-parso",
         "python-partd",
+        "python-pygit2",
+        "python-pynacl",
         "python-rfc3339-validator",
         "python-stack-data",
         "python-tblib",
@@ -183,7 +262,33 @@
         "python-tornado",
         "python-yarl",
         "python-zarr",
-        "python-zmq"
+        "python-zmq",
+        "python-zstandard"
+      ]
+    },
+    {
+      "component": "python-pynacl",
+      "count": 43,
+      "prerel_abi_blocked": true,
+      "blocked_by": [
+        "python-cffi"
+      ]
+    },
+    {
+      "component": "python-pyqt6",
+      "count": 40,
+      "prerel_abi_blocked": true,
+      "blocked_by": [
+        "dbus-python"
+      ]
+    },
+    {
+      "component": "python-oslo-i18n",
+      "count": 38,
+      "blocked_by": [
+        "python-dulwich",
+        "python-openstackdocstheme",
+        "python-stestr"
       ]
     },
     {
@@ -193,6 +298,7 @@
         "ipython",
         "python-asttokens",
         "python-jedi",
+        "python-matplotlib",
         "python-parso",
         "python-stack-data"
       ]
@@ -202,15 +308,6 @@
       "count": 38,
       "blocked_by": [
         "python-dulwich"
-      ]
-    },
-    {
-      "component": "python-oslo-i18n",
-      "count": 37,
-      "blocked_by": [
-        "python-dulwich",
-        "python-openstackdocstheme",
-        "python-stestr"
       ]
     },
     {
@@ -235,24 +332,26 @@
       ]
     },
     {
+      "component": "python-arrow",
+      "count": 35,
+      "blocked_by": [
+        "python-dateparser"
+      ]
+    },
+    {
       "component": "sympy",
       "count": 35,
       "blocked_by": [
         "antlr4-project",
         "ipython",
+        "llvm",
         "python-asttokens",
         "python-cloudpickle",
         "python-jedi",
+        "python-matplotlib",
         "python-mpmath",
         "python-parso",
         "python-stack-data"
-      ]
-    },
-    {
-      "component": "python-arrow",
-      "count": 34,
-      "blocked_by": [
-        "python-dateparser"
       ]
     },
     {
@@ -260,7 +359,23 @@
       "count": 33,
       "blocked_by": [
         "python-aiohttp",
+        "python-cffi",
+        "python-pycares",
         "python-yarl"
+      ]
+    },
+    {
+      "component": "python-oslo-utils",
+      "count": 33,
+      "blocked_by": [
+        "python-cffi",
+        "python-cryptography",
+        "python-ddt",
+        "python-dulwich",
+        "python-openstackdocstheme",
+        "python-oslo-config",
+        "python-oslo-i18n",
+        "python-stestr"
       ]
     },
     {
@@ -268,13 +383,20 @@
       "count": 33
     },
     {
+      "component": "libcomps",
+      "count": 32,
+      "prerel_abi_blocked": true
+    },
+    {
       "component": "python-nbclient",
       "count": 32,
       "blocked_by": [
         "ipython",
         "jupyterlab",
+        "python-argon2-cffi-bindings",
         "python-arrow",
         "python-asttokens",
+        "python-cffi",
         "python-httpcore",
         "python-httpx",
         "python-ipykernel",
@@ -301,31 +423,11 @@
       ]
     },
     {
-      "component": "python-oslo-utils",
-      "count": 32,
-      "blocked_by": [
-        "python-ddt",
-        "python-dulwich",
-        "python-openstackdocstheme",
-        "python-oslo-config",
-        "python-oslo-i18n",
-        "python-stestr"
-      ]
-    },
-    {
-      "component": "python-truststore",
+      "component": "python-keystoneauth1",
       "count": 31,
       "blocked_by": [
-        "python-aiohttp",
-        "python-httpcore",
-        "python-httpx",
-        "python-yarl"
-      ]
-    },
-    {
-      "component": "python-keystoneauth1",
-      "count": 30,
-      "blocked_by": [
+        "python-cffi",
+        "python-cryptography",
         "python-dulwich",
         "python-openstackdocstheme",
         "python-oslo-config",
@@ -335,13 +437,39 @@
       ]
     },
     {
+      "component": "python-truststore",
+      "count": 31,
+      "blocked_by": [
+        "python-aiohttp",
+        "python-cffi",
+        "python-cryptography",
+        "python-httpcore",
+        "python-httpx",
+        "python-yarl"
+      ]
+    },
+    {
+      "component": "python-botocore",
+      "count": 29
+    },
+    {
+      "component": "python-argon2-cffi-bindings",
+      "count": 29,
+      "prerel_abi_blocked": true,
+      "blocked_by": [
+        "python-cffi"
+      ]
+    },
+    {
       "component": "python-nbconvert",
       "count": 28,
       "blocked_by": [
         "ipython",
         "jupyterlab",
+        "python-argon2-cffi-bindings",
         "python-arrow",
         "python-asttokens",
+        "python-cffi",
         "python-httpcore",
         "python-httpx",
         "python-ipykernel",
@@ -369,20 +497,8 @@
       ]
     },
     {
-      "component": "python-httpx2",
-      "count": 28,
-      "blocked_by": [
-        "python-dunamai",
-        "python-socksio",
-        "python-starlette",
-        "python-truststore",
-        "python-uv-dynamic-versioning",
-        "python-uvicorn"
-      ]
-    },
-    {
       "component": "python-oslo-config",
-      "count": 27,
+      "count": 28,
       "blocked_by": [
         "python-debtcollector",
         "python-dulwich",
@@ -397,19 +513,22 @@
       ]
     },
     {
-      "component": "python-joblib",
-      "count": 26,
+      "component": "python-httpx2",
+      "count": 28,
       "blocked_by": [
-        "python-cloudpickle"
+        "python-cffi",
+        "python-cryptography",
+        "python-dunamai",
+        "python-socksio",
+        "python-starlette",
+        "python-truststore",
+        "python-uv-dynamic-versioning",
+        "python-uvicorn"
       ]
     },
     {
-      "component": "python-botocore",
-      "count": 26
-    },
-    {
       "component": "python-oslo-serialization",
-      "count": 26,
+      "count": 27,
       "blocked_by": [
         "python-dulwich",
         "python-openstackdocstheme",
@@ -419,123 +538,47 @@
       ]
     },
     {
-      "component": "python-isoduration",
+      "component": "python-joblib",
       "count": 26,
       "blocked_by": [
-        "python-arrow"
-      ]
-    },
-    {
-      "component": "python-debtcollector",
-      "count": 25,
-      "blocked_by": [
-        "python-dulwich",
-        "python-openstackdocstheme",
-        "python-stestr"
-      ]
-    },
-    {
-      "component": "python-openstacksdk",
-      "count": 24,
-      "blocked_by": [
-        "python-keystoneauth1",
-        "python-oslo-config",
-        "python-oslo-i18n",
-        "python-stestr"
+        "python-cloudpickle"
       ]
     },
     {
       "component": "python-s3transfer",
-      "count": 23,
+      "count": 26,
       "blocked_by": [
         "python-botocore"
-      ]
-    },
-    {
-      "component": "python-boto3",
-      "count": 22,
-      "blocked_by": [
-        "python-botocore",
-        "python-s3transfer"
-      ]
-    },
-    {
-      "component": "python-terminado",
-      "count": 22,
-      "blocked_by": [
-        "python-tornado"
-      ]
-    },
-    {
-      "component": "python-shapely",
-      "count": 21,
-      "blocked_by": [
-        "pyproj"
-      ]
-    },
-    {
-      "component": "python-jupyter-events",
-      "count": 21,
-      "blocked_by": [
-        "python-arrow",
-        "python-isoduration",
-        "python-rfc3339-validator"
-      ]
-    },
-    {
-      "component": "python-jupyter-server-terminals",
-      "count": 21,
-      "blocked_by": [
-        "python-terminado",
-        "python-tornado"
-      ]
-    },
-    {
-      "component": "python-scikit-learn",
-      "count": 20,
-      "unresolvable": true
-    },
-    {
-      "component": "python-starlette",
-      "count": 20,
-      "blocked_by": [
-        "python-httpcore",
-        "python-httpx",
-        "python-httpx2",
-        "python-truststore"
-      ]
-    },
-    {
-      "component": "python-jupyter-server",
-      "count": 20,
-      "blocked_by": [
-        "ipython",
-        "python-arrow",
-        "python-asttokens",
-        "python-ipykernel",
-        "python-isoduration",
-        "python-jedi",
-        "python-jupyter-client",
-        "python-jupyter-events",
-        "python-jupyter-server",
-        "python-jupyter-server-terminals",
-        "python-nbclient",
-        "python-nbconvert",
-        "python-nest-asyncio",
-        "python-parso",
-        "python-pytest-jupyter",
-        "python-rfc3339-validator",
-        "python-stack-data",
-        "python-terminado",
-        "python-tornado",
-        "python-zmq"
       ]
     }
   ],
   "most_commonly_last_blocking": [
     {
+      "component": "pygobject3",
+      "count": 80,
+      "prerel_abi_blocked": true
+    },
+    {
+      "component": "python-cffi",
+      "count": 43,
+      "prerel_abi_blocked": true
+    },
+    {
+      "component": "python-matplotlib",
+      "count": 32,
+      "prerel_abi_blocked": true,
+      "blocked_by": [
+        "dbus-python",
+        "pygobject3",
+        "python-cffi",
+        "python-pyqt6",
+        "python-qt5",
+        "python-wxpython4"
+      ]
+    },
+    {
       "component": "python-pydantic",
-      "count": 36,
+      "count": 29,
       "blocked_by": [
         "python-asttokens",
         "python-cloudpickle",
@@ -548,57 +591,59 @@
     },
     {
       "component": "python-msrest",
-      "count": 25,
+      "count": 24,
       "blocked_by": [
         "python-aiohttp",
+        "python-cffi",
+        "python-pycares",
         "python-yarl"
       ]
     },
     {
-      "component": "python-twisted",
-      "count": 20,
+      "component": "python-sqlalchemy",
+      "count": 17,
+      "prerel_abi_blocked": true,
       "blocked_by": [
-        "python-httpcore",
-        "python-httpx"
+        "python-mysqlclient",
+        "python-psycopg3"
       ]
     },
     {
-      "component": "python-dns",
-      "count": 11,
+      "component": "python-twisted",
+      "count": 14,
       "blocked_by": [
+        "python-cffi",
+        "python-cryptography",
         "python-httpcore",
-        "python-httpx"
+        "python-httpx",
+        "python-pynacl"
+      ]
+    },
+    {
+      "component": "vtk",
+      "count": 12,
+      "prerel_abi_blocked": true,
+      "blocked_by": [
+        "vtk"
+      ]
+    },
+    {
+      "component": "dbus-python",
+      "count": 12,
+      "prerel_abi_blocked": true,
+      "blocked_by": [
+        "pygobject3"
       ]
     },
     {
       "component": "python-tornado",
-      "count": 10
-    },
-    {
-      "component": "glade",
       "count": 7
     },
     {
       "component": "python-stestr",
-      "count": 7,
-      "blocked_by": [
-        "python-ddt"
-      ]
-    },
-    {
-      "component": "python-psycopg3",
-      "count": 7,
-      "blocked_by": [
-        "python-shapely"
-      ]
-    },
-    {
-      "component": "python-astropy",
       "count": 6,
       "blocked_by": [
-        "python-pytest-arraydiff",
-        "python-pytest-astropy",
-        "python-scikit-image"
+        "python-ddt"
       ]
     },
     {
@@ -609,15 +654,42 @@
       ]
     },
     {
-      "component": "python-flexmock",
+      "component": "python-astropy",
       "count": 5,
       "blocked_by": [
+        "python-matplotlib",
+        "python-pytest-arraydiff",
+        "python-pytest-astropy",
+        "python-scikit-image"
+      ]
+    },
+    {
+      "component": "libcomps",
+      "count": 5,
+      "prerel_abi_blocked": true
+    },
+    {
+      "component": "glade",
+      "count": 4,
+      "blocked_by": [
+        "pygobject3"
+      ]
+    },
+    {
+      "component": "python-time-machine",
+      "count": 4
+    },
+    {
+      "component": "python-flexmock",
+      "count": 4,
+      "blocked_by": [
+        "pygobject3",
         "python-twisted"
       ]
     },
     {
       "component": "python-vcrpy",
-      "count": 5,
+      "count": 4,
       "blocked_by": [
         "python-aiohttp",
         "python-boto3",
@@ -631,59 +703,63 @@
     },
     {
       "component": "python-reportlab",
-      "count": 5
-    },
-    {
-      "component": "ansible-core",
       "count": 4
     },
     {
-      "component": "python-time-machine",
-      "count": 4
-    },
-    {
-      "component": "python-peewee",
+      "component": "python-dns",
       "count": 4,
       "blocked_by": [
-        "python-psycopg3"
+        "python-aioquic",
+        "python-cffi",
+        "python-cryptography",
+        "python-httpcore",
+        "python-httpx"
       ]
-    },
-    {
-      "component": "python-pyopengl",
-      "count": 4,
-      "blocked_by": [
-        "pygame"
-      ]
-    },
-    {
-      "component": "python-google-auth",
-      "count": 4,
-      "blocked_by": [
-        "python-aiohttp",
-        "python-yarl"
-      ]
-    },
-    {
-      "component": "python-dulwich",
-      "count": 3,
-      "blocked_by": [
-        "python-aiohttp",
-        "python-yarl"
-      ]
-    },
-    {
-      "component": "grpc",
-      "count": 3,
-      "unresolvable": true
     }
   ],
   "most_commonly_last_blocking_combinations": [
     {
       "components": [
+        "python-cffi",
+        "python-cryptography"
+      ],
+      "count": 94
+    },
+    {
+      "components": [
+        "dbus-python",
+        "python-qt5"
+      ],
+      "count": 17
+    },
+    {
+      "components": [
+        "dbus-python",
+        "pygobject3"
+      ],
+      "count": 16
+    },
+    {
+      "components": [
+        "python-cffi",
+        "python-cryptography",
+        "python-pynacl"
+      ],
+      "count": 15
+    },
+    {
+      "components": [
+        "dbus-python",
+        "python-pyqt6"
+      ],
+      "count": 12
+    },
+    {
+      "components": [
         "python-aiohttp",
         "python-yarl"
       ],
-      "count": 21
+      "count": 10
     },
     {
       "components": [
@@ -693,30 +769,7 @@
         "python-parso",
         "python-stack-data"
       ],
-      "count": 11
-    },
-    {
-      "components": [
-        "python-httpcore",
-        "python-httpx"
-      ],
       "count": 9
-    },
-    {
-      "components": [
-        "python-mpmath",
-        "sympy"
-      ],
-      "count": 8
-    },
-    {
-      "components": [
-        "fedora-messaging",
-        "python-crochet",
-        "python-pika",
-        "python-twisted"
-      ],
-      "count": 8
     },
     {
       "components": [
@@ -728,17 +781,21 @@
     },
     {
       "components": [
-        "python-httpcore",
-        "python-httpx",
-        "python-pydantic"
+        "fedora-messaging",
+        "python-cffi",
+        "python-crochet",
+        "python-cryptography",
+        "python-pika",
+        "python-twisted"
       ],
-      "count": 6
+      "count": 7
     },
     {
       "components": [
-        "python-cloudpickle",
-        "python-joblib",
-        "python-scikit-learn"
+        "python-aiohttp",
+        "python-cffi",
+        "python-cryptography",
+        "python-yarl"
       ],
       "count": 6
     },
@@ -753,23 +810,28 @@
     },
     {
       "components": [
+        "dbus-python",
         "gnuradio",
+        "pygobject3",
         "python-pyopengl",
         "python-pyqtgraph",
+        "python-qt5",
         "python-zmq"
       ],
       "count": 5
     },
     {
       "components": [
-        "python-astropy",
-        "python-pytest-arraydiff",
-        "python-pytest-astropy"
+        "python-httpcore",
+        "python-httpx",
+        "python-pydantic"
       ],
       "count": 5
     },
     {
       "components": [
+        "python-cffi",
+        "python-cryptography",
         "python-msrest",
         "python-msrestazure"
       ],
@@ -777,68 +839,57 @@
     },
     {
       "components": [
-        "python-eth-utils",
-        "python-pydantic"
-      ],
-      "count": 5
-    },
-    {
-      "components": [
-        "breezy",
-        "python-dulwich"
-      ],
-      "count": 4
-    },
-    {
-      "components": [
-        "python-httpx2",
-        "python-truststore"
-      ],
-      "count": 4
-    },
-    {
-      "components": [
-        "mkdocs-material",
-        "python-backrefs"
-      ],
-      "count": 4
-    },
-    {
-      "components": [
-        "pylint",
-        "python-astroid"
-      ],
-      "count": 4
-    },
-    {
-      "components": [
         "python-boto3",
         "python-botocore",
         "python-s3transfer"
       ],
-      "count": 3
+      "count": 4
     },
     {
       "components": [
-        "python-httpcore",
-        "python-httpx",
-        "python-starlette"
+        "ansible-core",
+        "python-cffi",
+        "python-cryptography"
       ],
-      "count": 3
+      "count": 4
     },
     {
       "components": [
-        "python-blosc2",
-        "python-ndindex",
-        "python-tables"
+        "python-cffi",
+        "python-cryptography",
+        "python-twisted"
       ],
-      "count": 3
+      "count": 4
+    },
+    {
+      "components": [
+        "python-cffi",
+        "python-cryptography",
+        "python-dns"
+      ],
+      "count": 4
+    },
+    {
+      "components": [
+        "python-matplotlib",
+        "python-mpmath",
+        "sympy"
+      ],
+      "count": 4
+    },
+    {
+      "components": [
+        "python-astropy",
+        "python-pytest-arraydiff",
+        "python-pytest-astropy"
+      ],
+      "count": 4
     }
   ],
   "dependency_loops": [
     [
-      "python-itemadapter",
-      "python-itemadapter"
+      "kiwi",
+      "kiwi"
     ],
     [
       "python-itemadapter",
@@ -849,6 +900,14 @@
       "python-itemadapter",
       "python-scrapy",
       "python-itemadapter"
+    ],
+    [
+      "python-itemadapter",
+      "python-itemadapter"
+    ],
+    [
+      "vtk",
+      "vtk"
     ]
   ]
 }
