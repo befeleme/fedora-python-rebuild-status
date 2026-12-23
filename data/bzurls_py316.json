@@ -3,26 +3,6 @@
     "urls": [],
     "summaries": []
   },
-  "DisplayCAL": {
-    "urls": [],
-    "summaries": []
-  },
-  "OpenColorIO": {
-    "urls": [],
-    "summaries": []
-  },
-  "OpenImageIO": {
-    "urls": [],
-    "summaries": []
-  },
-  "PyMca": {
-    "urls": [],
-    "summaries": []
-  },
-  "YafaRay": {
-    "urls": [],
-    "summaries": []
-  },
   "abrt": {
     "urls": [],
     "summaries": []
@@ -111,19 +91,11 @@
     "urls": [],
     "summaries": []
   },
-  "f3d": {
-    "urls": [],
-    "summaries": []
-  },
   "fedora-easy-karma": {
     "urls": [],
     "summaries": []
   },
   "freeipa-healthcheck": {
-    "urls": [],
-    "summaries": []
-  },
-  "gdl": {
     "urls": [],
     "summaries": []
   },
@@ -134,10 +106,6 @@
     "summaries": [
       "glade fails to build with Python 3.16: error: implicit declaration of function \u2018PySys_SetArgvEx\u2019 / \u2018Py_SetProgramName\u2019"
     ]
-  },
-  "gmsh": {
-    "urls": [],
-    "summaries": []
   },
   "gnome-abrt": {
     "urls": [],
@@ -183,10 +151,6 @@
     "urls": [],
     "summaries": []
   },
-  "krita": {
-    "urls": [],
-    "summaries": []
-  },
   "lammps": {
     "urls": [],
     "summaries": []
@@ -199,23 +163,11 @@
     "urls": [],
     "summaries": []
   },
-  "libfreenect": {
-    "urls": [],
-    "summaries": []
-  },
-  "libopenshot": {
-    "urls": [],
-    "summaries": []
-  },
   "libpst": {
     "urls": [],
     "summaries": []
   },
   "librepo": {
-    "urls": [],
-    "summaries": []
-  },
-  "libsonata": {
     "urls": [],
     "summaries": []
   },
@@ -231,15 +183,7 @@
     "urls": [],
     "summaries": []
   },
-  "materialx": {
-    "urls": [],
-    "summaries": []
-  },
   "mkosi": {
-    "urls": [],
-    "summaries": []
-  },
-  "mlt": {
     "urls": [],
     "summaries": []
   },
@@ -256,14 +200,6 @@
     ]
   },
   "modulemd-tools": {
-    "urls": [],
-    "summaries": []
-  },
-  "morphio": {
-    "urls": [],
-    "summaries": []
-  },
-  "netgen-mesher": {
     "urls": [],
     "summaries": []
   },
@@ -291,19 +227,15 @@
       "obs-studio fails to build with Python 3.16: scripting/obs-scripting-python.c:1648:9: error: implicit declaration of function \u2018PySys_SetArgv\u2019; did you mean \u2018PySys_GetAttr\u2019?"
     ]
   },
+  "onnx": {
+    "urls": [],
+    "summaries": []
+  },
   "onnxruntime": {
     "urls": [],
     "summaries": []
   },
-  "opencv": {
-    "urls": [],
-    "summaries": []
-  },
   "openmeeg": {
-    "urls": [],
-    "summaries": []
-  },
-  "openshadinglanguage": {
     "urls": [],
     "summaries": []
   },
@@ -339,15 +271,7 @@
       "pyotherside fails to build with Python 3.16: qpython_priv.cpp:540:5: error: \u2018PySys_SetArgvEx\u2019 was not declared in this scope"
     ]
   },
-  "pyproj": {
-    "urls": [],
-    "summaries": []
-  },
   "pysvn": {
-    "urls": [],
-    "summaries": []
-  },
-  "python-Pympler": {
     "urls": [],
     "summaries": []
   },
@@ -372,10 +296,6 @@
     "summaries": []
   },
   "python-apsw": {
-    "urls": [],
-    "summaries": []
-  },
-  "python-ase": {
     "urls": [],
     "summaries": []
   },
@@ -404,6 +324,10 @@
     "summaries": []
   },
   "python-backrefs": {
+    "urls": [],
+    "summaries": []
+  },
+  "python-basemap": {
     "urls": [],
     "summaries": []
   },
@@ -471,10 +395,6 @@
     "urls": [],
     "summaries": []
   },
-  "python-deap": {
-    "urls": [],
-    "summaries": []
-  },
   "python-demjson": {
     "urls": [
       "https://bugzilla.redhat.com/show_bug.cgi?id=2578217"
@@ -506,14 +426,6 @@
   "python-django-filter": {
     "urls": [],
     "summaries": []
-  },
-  "python-enchant": {
-    "urls": [
-      "https://bugzilla.redhat.com/show_bug.cgi?id=2584214"
-    ],
-    "summaries": [
-      "rpmlint fails to build with Python 3.16: ValueError: bad typecode (must be: b, B, w, h, H, i, I, l, L, q, Q, e, f, d, Zf, Zd)"
-    ]
   },
   "python-et_xmlfile": {
     "urls": [],
@@ -559,10 +471,6 @@
       "python-gast fails to build with Python 3.16: UnparserTestCase.test_ast_py: AssertionError"
     ]
   },
-  "python-geomdl": {
-    "urls": [],
-    "summaries": []
-  },
   "python-googleapis-common-protos": {
     "urls": [],
     "summaries": []
@@ -574,10 +482,6 @@
     "summaries": [
       "python-gpxpy fails to build with Python 3.16: xml.dom.WrongDocumentErr: <DOM Element: wpt at 0x7f0fa1029440> was created by a different document"
     ]
-  },
-  "python-graph-tool": {
-    "urls": [],
-    "summaries": []
   },
   "python-hdfs": {
     "urls": [],
@@ -595,10 +499,6 @@
       "python-html5-parser fails to build with Python 3.16: xml.dom.NamespaceErr: illegal use of the 'xmlns' attribute for the wrong namespace"
     ]
   },
-  "python-humblewx": {
-    "urls": [],
-    "summaries": []
-  },
   "python-indexed_gzip": {
     "urls": [],
     "summaries": []
@@ -608,10 +508,6 @@
     "summaries": []
   },
   "python-inquirer": {
-    "urls": [],
-    "summaries": []
-  },
-  "python-inspyred": {
     "urls": [],
     "summaries": []
   },
@@ -639,23 +535,7 @@
       "python-lmdb fails to build with Python 3.16: error: \u2018Py_FileSystemDefaultEncoding\u2019 undeclared (first use in this function); did you mean \u2018PyUnicode_GetDefaultEncoding\u2019?"
     ]
   },
-  "python-lmfit": {
-    "urls": [],
-    "summaries": []
-  },
-  "python-mako": {
-    "urls": [],
-    "summaries": []
-  },
-  "python-matplotlib": {
-    "urls": [],
-    "summaries": []
-  },
   "python-matplotlib-scalebar": {
-    "urls": [],
-    "summaries": []
-  },
-  "python-meautility": {
     "urls": [],
     "summaries": []
   },
@@ -668,18 +548,6 @@
     "summaries": []
   },
   "python-mirrors-countme": {
-    "urls": [],
-    "summaries": []
-  },
-  "python-missingno": {
-    "urls": [],
-    "summaries": []
-  },
-  "python-mplcairo": {
-    "urls": [],
-    "summaries": []
-  },
-  "python-mplcursors": {
     "urls": [],
     "summaries": []
   },
@@ -715,19 +583,7 @@
       "python-nest-asyncio fails to build with Python 3.16: The event loop policy system has been removed from Python 3.16"
     ]
   },
-  "python-nitime": {
-    "urls": [],
-    "summaries": []
-  },
-  "python-nixio": {
-    "urls": [],
-    "summaries": []
-  },
   "python-numcodecs": {
-    "urls": [],
-    "summaries": []
-  },
-  "python-numpydoc": {
     "urls": [],
     "summaries": []
   },
@@ -740,10 +596,6 @@
     "summaries": []
   },
   "python-oletools": {
-    "urls": [],
-    "summaries": []
-  },
-  "python-opfunu": {
     "urls": [],
     "summaries": []
   },
@@ -772,10 +624,6 @@
     "summaries": []
   },
   "python-persist-queue": {
-    "urls": [],
-    "summaries": []
-  },
-  "python-phyghtmap": {
     "urls": [],
     "summaries": []
   },
@@ -815,7 +663,7 @@
       "python-py-walk fails to build with Python 3.16: test_git_cases: assert True == False"
     ]
   },
-  "python-pyface": {
+  "python-pydantic": {
     "urls": [],
     "summaries": []
   },
@@ -835,19 +683,7 @@
     "urls": [],
     "summaries": []
   },
-  "python-pymapvbvd": {
-    "urls": [],
-    "summaries": []
-  },
   "python-pymemcache": {
-    "urls": [],
-    "summaries": []
-  },
-  "python-pynwb": {
-    "urls": [],
-    "summaries": []
-  },
-  "python-pyobd": {
     "urls": [],
     "summaries": []
   },
@@ -891,15 +727,7 @@
     "urls": [],
     "summaries": []
   },
-  "python-pytest-mpl": {
-    "urls": [],
-    "summaries": []
-  },
   "python-pytest-qt": {
-    "urls": [],
-    "summaries": []
-  },
-  "python-pytest-regressions": {
     "urls": [],
     "summaries": []
   },
@@ -934,10 +762,6 @@
     "summaries": [
       "python-pyvlx fails to build with Python 3.16: The event loop policy system has been removed from Python 3.16"
     ]
-  },
-  "python-pywt": {
-    "urls": [],
-    "summaries": []
   },
   "python-qcustomplot-pyqt": {
     "urls": [],
@@ -979,14 +803,6 @@
     "urls": [],
     "summaries": []
   },
-  "python-scipy-doctest": {
-    "urls": [],
-    "summaries": []
-  },
-  "python-seaborn": {
-    "urls": [],
-    "summaries": []
-  },
   "python-sentry-sdk": {
     "urls": [
       "https://bugzilla.redhat.com/show_bug.cgi?id=2504579"
@@ -1007,31 +823,11 @@
     "urls": [],
     "summaries": []
   },
-  "python-sortedcontainers": {
-    "urls": [],
-    "summaries": []
-  },
-  "python-sphinx-gallery": {
-    "urls": [],
-    "summaries": []
-  },
-  "python-spyking-circus": {
-    "urls": [],
-    "summaries": []
-  },
-  "python-sqlalchemy": {
-    "urls": [],
-    "summaries": []
-  },
   "python-sqlalchemy_schemadisplay": {
     "urls": [],
     "summaries": []
   },
   "python-stdlibs": {
-    "urls": [],
-    "summaries": []
-  },
-  "python-steps": {
     "urls": [],
     "summaries": []
   },
@@ -1059,10 +855,6 @@
       "python-tornado fails to build with Python 3.16: The event loop policy system has been removed from Python 3.16"
     ]
   },
-  "python-traitsui": {
-    "urls": [],
-    "summaries": []
-  },
   "python-triton": {
     "urls": [],
     "summaries": []
@@ -1083,10 +875,6 @@
     "urls": [],
     "summaries": []
   },
-  "python-vedo": {
-    "urls": [],
-    "summaries": []
-  },
   "python-wand": {
     "urls": [],
     "summaries": []
@@ -1096,10 +884,6 @@
     "summaries": []
   },
   "python-willow": {
-    "urls": [],
-    "summaries": []
-  },
-  "python-wordcloud": {
     "urls": [],
     "summaries": []
   },
@@ -1215,18 +999,6 @@
       "scribus fails to build with Python 3.16: scriptplugin/scriptercore.cpp:274:9:  error: \u2018PySys_SetArgv\u2019 was not declared in this scope; did you mean \u2018PySys_GetAttr\u2019"
     ]
   },
-  "shybrid": {
-    "urls": [],
-    "summaries": []
-  },
-  "smoldyn": {
-    "urls": [],
-    "summaries": []
-  },
-  "sundials": {
-    "urls": [],
-    "summaries": []
-  },
   "swift-lang": {
     "urls": [],
     "summaries": []
@@ -1270,10 +1042,6 @@
     "summaries": [
       "vapoursynth fails to build with Python 3.16: error: \u2018Py_SetProgramName\u2019 was not declared in this scope; did you mean \u2018p_Py_SetProgramName\u2019"
     ]
-  },
-  "vtk": {
-    "urls": [],
-    "summaries": []
   },
   "xapps": {
     "urls": [],

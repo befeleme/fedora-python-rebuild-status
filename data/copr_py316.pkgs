@@ -2,7 +2,7 @@
 389-ds-base	succeeded
 COPASI	failed
 Cython	succeeded
-DisplayCAL	failed
+DisplayCAL	succeeded
 FP16	succeeded
 GitPython	succeeded
 HepMC3	succeeded
@@ -11,11 +11,11 @@ MUSIC	succeeded
 Macaulay2	succeeded
 NFStest	succeeded
 NLopt	succeeded
-OpenColorIO	failed
-OpenImageIO	failed
+OpenColorIO	succeeded
+OpenImageIO	succeeded
 OpenLP	succeeded
 PyGreSQL	succeeded
-PyMca	failed
+PyMca	succeeded
 PyQt-builder	succeeded
 PySolFC	succeeded
 PyX	succeeded
@@ -26,7 +26,7 @@ ServiceReport	succeeded
 Silo	succeeded
 SoapySDR	succeeded
 WALinuxAgent	succeeded
-YafaRay	failed
+YafaRay	succeeded
 Zim	succeeded
 aactivator	succeeded
 abiword	succeeded
@@ -188,7 +188,7 @@ espresso	succeeded
 esptool	succeeded
 evemu	succeeded
 f2py-cmake	succeeded
-f3d	failed
+f3d	succeeded
 fail2ban	succeeded
 fapolicy-analyzer	succeeded
 fedfind	succeeded
@@ -219,7 +219,7 @@ gcovr	succeeded
 gdal	succeeded
 gdb	succeeded
 gdcm	succeeded
-gdl	failed
+gdl	succeeded
 gensio	succeeded
 geopmd	succeeded
 gerrymander	succeeded
@@ -240,7 +240,7 @@ glade	failed
 glaxnimate	succeeded
 globus-net-manager	succeeded
 glusterfs	succeeded
-gmsh	failed
+gmsh	succeeded
 gnofract4d	succeeded
 gnome-abrt	failed
 gnome-browser-connector	succeeded
@@ -256,6 +256,7 @@ gnulib	succeeded
 gnumeric	failed
 gobject-introspection	succeeded
 gom	succeeded
+gpaw	succeeded
 gpgmepy	succeeded
 gphotoframe	succeeded
 gplugin	succeeded
@@ -325,7 +326,7 @@ kf6-kwidgetsaddons	succeeded
 kf6-kxmlgui	succeeded
 khal	succeeded
 khard	succeeded
-kicad	failed
+kicad	succeeded
 kig	succeeded
 knot	succeeded
 koan	failed
@@ -336,7 +337,7 @@ koji-flatpak	succeeded
 koji-image-builder	succeeded
 koji-osbuild	succeeded
 kopeninghours	succeeded
-krita	failed
+krita	succeeded
 kurchu	succeeded
 kvirc	succeeded
 lammps	failed
@@ -369,7 +370,7 @@ libdnet	succeeded
 libdnf	succeeded
 libesedb	succeeded
 libffado	succeeded
-libfreenect	failed
+libfreenect	succeeded
 libftdi	succeeded
 libgexiv2	succeeded
 libgexiv2_0.14	succeeded
@@ -393,7 +394,7 @@ libnbd	succeeded
 libnuml	succeeded
 libnvme	succeeded
 libolm	succeeded
-libopenshot	failed
+libopenshot	succeeded
 libopentims	succeeded
 liborcus	succeeded
 libpeas	succeeded
@@ -416,7 +417,7 @@ libsemanage	succeeded
 libsigrokdecode	succeeded
 libsmbios	succeeded
 libsolv	succeeded
-libsonata	failed
+libsonata	succeeded
 libstoragemgmt	succeeded
 libsvm	succeeded
 libtalloc	succeeded
@@ -457,7 +458,7 @@ marisa	succeeded
 marshalparser	succeeded
 mat2	failed
 mate-menu	succeeded
-materialx	failed
+materialx	succeeded
 mathgl	succeeded
 maturin	succeeded
 mcomix3	succeeded
@@ -476,14 +477,14 @@ mkdocs-bootstrap	succeeded
 mkdocs-bootswatch	succeeded
 mkosi	failed
 mlpack	succeeded
-mlt	failed
+mlt	succeeded
 mock	failed
 mod_wsgi	failed
 modpoll	succeeded
 modulemd-tools	failed
 mogui	succeeded
 monkeytype	succeeded
-morphio	failed
+morphio	succeeded
 mozo	succeeded
 mpi4py	succeeded
 mpich	succeeded
@@ -500,7 +501,7 @@ needrestart	succeeded
 nest	succeeded
 net-snmp	succeeded
 netcdf4-python	succeeded
-netgen-mesher	failed
+netgen-mesher	succeeded
 netplan	succeeded
 newt	succeeded
 nfs-ganesha	failed
@@ -534,15 +535,15 @@ ogr2osm	succeeded
 omniORB	succeeded
 omniORBpy	succeeded
 onionshare	succeeded
-onnx	succeeded
+onnx	failed
 onnxruntime	failed
 openbabel	succeeded
-opencv	failed
+opencv	succeeded
 openmeeg	failed
 openmpi	succeeded
 openscap	succeeded
 openscap-report	succeeded
-openshadinglanguage	failed
+openshadinglanguage	succeeded
 openshot	succeeded
 opensips	succeeded
 openssh-ldap-authkeys	succeeded
@@ -573,6 +574,7 @@ perl-Inline-Python	succeeded
 persepolis	succeeded
 petsc	succeeded
 pew	succeeded
+pg_activity	succeeded
 photocollage	succeeded
 picard	succeeded
 piccata	succeeded
@@ -644,6 +646,7 @@ pymilia	succeeded
 pymodbus	succeeded
 pymol	succeeded
 pyodbc	succeeded
+pyosmium	succeeded
 pyotherside	failed
 pyowm	succeeded
 pyp2spec	succeeded
@@ -651,7 +654,7 @@ pyparsing	succeeded
 pyparted	succeeded
 pypolicyd-spf	succeeded
 pyppd	succeeded
-pyproj	failed
+pyproj	succeeded
 pyqtwebengine	succeeded
 pyscard	succeeded
 pyserial	succeeded
@@ -677,7 +680,7 @@ python-PyGithub	succeeded
 python-PyMySQL	succeeded
 python-PyPDF2	succeeded
 python-PyRSS2Gen	succeeded
-python-Pympler	failed
+python-Pympler	succeeded
 python-QtAwesome	succeeded
 python-QtPy	succeeded
 python-ROPGadget	succeeded
@@ -760,7 +763,7 @@ python-arpy	succeeded
 python-array-api-strict	succeeded
 python-asciitree	succeeded
 python-asdl	succeeded
-python-ase	failed
+python-ase	succeeded
 python-asgi-lifespan	succeeded
 python-asgiref	succeeded
 python-asn1	succeeded
@@ -880,6 +883,7 @@ python-backrefs	failed
 python-banal	succeeded
 python-base58	succeeded
 python-baseconv	succeeded
+python-basemap	failed
 python-bases	succeeded
 python-basis_set_exchange	succeeded
 python-batalgorithm	succeeded
@@ -1141,7 +1145,7 @@ python-dbus-next	succeeded
 python-dbus-python-client-gen	succeeded
 python-dbus-signature-pyparsing	succeeded
 python-dbusmock	succeeded
-python-deap	failed
+python-deap	succeeded
 python-debian	succeeded
 python-debian-inspector	succeeded
 python-debianbts	succeeded
@@ -1176,6 +1180,7 @@ python-distro	succeeded
 python-distroinfo	succeeded
 python-distutils-extra	succeeded
 python-django-ajax-selects	succeeded
+python-django-allauth	succeeded
 python-django-angular	succeeded
 python-django-annoying	succeeded
 python-django-appconf	succeeded
@@ -1198,6 +1203,7 @@ python-django-gravatar2	succeeded
 python-django-haystack	succeeded
 python-django-js-asset	succeeded
 python-django-macros	succeeded
+python-django-mailman3	succeeded
 python-django-markdownx	succeeded
 python-django-mptt	succeeded
 python-django-pdb	succeeded
@@ -1267,7 +1273,7 @@ python-embreex	succeeded
 python-emcee	succeeded
 python-emoji	succeeded
 python-empy	succeeded
-python-enchant	failed
+python-enchant	succeeded
 python-enlighten	succeeded
 python-enrich	succeeded
 python-enthought-sphinx-theme	succeeded
@@ -1417,9 +1423,11 @@ python-gearbox	succeeded
 python-gelidum	succeeded
 python-gemfileparser2	succeeded
 python-genshi	succeeded
+python-geodatasets	succeeded
 python-geographiclib	succeeded
 python-geojson	succeeded
-python-geomdl	failed
+python-geomdl	succeeded
+python-geopandas	succeeded
 python-gertty	succeeded
 python-getmac	succeeded
 python-gettext	succeeded
@@ -1447,7 +1455,7 @@ python-gpiozero	succeeded
 python-gpxpy	failed
 python-grabserial	succeeded
 python-gradunwarp	succeeded
-python-graph-tool	failed
+python-graph-tool	succeeded
 python-graphql-core	succeeded
 python-graphql-relay	succeeded
 python-graphviz	succeeded
@@ -1507,12 +1515,13 @@ python-httptools	succeeded
 python-huami-token	succeeded
 python-humanfriendly	succeeded
 python-humanize	succeeded
-python-humblewx	failed
+python-humblewx	succeeded
 python-hupper	succeeded
 python-husl	succeeded
 python-hvac	succeeded
 python-hwdata	succeeded
 python-hyperframe	succeeded
+python-hyperkitty	succeeded
 python-hyperlink	succeeded
 python-hypothesis	succeeded
 python-i3ipc	succeeded
@@ -1526,6 +1535,7 @@ python-idna	succeeded
 python-idstools	succeeded
 python-ifaddr	succeeded
 python-ifcfg	succeeded
+python-igraph	succeeded
 python-ijson	succeeded
 python-imageio	succeeded
 python-imagesize	succeeded
@@ -1546,7 +1556,7 @@ python-injector	succeeded
 python-inkex	failed
 python-inotify_simple	succeeded
 python-inquirer	failed
-python-inspyred	failed
+python-inspyred	succeeded
 python-installer	succeeded
 python-intbitset	succeeded
 python-interface-meta	succeeded
@@ -1690,7 +1700,7 @@ python-littleutils	succeeded
 python-llfuse	succeeded
 python-llvmlite	succeeded
 python-lmdb	failed
-python-lmfit	failed
+python-lmfit	succeeded
 python-locket	succeeded
 python-lockfile	succeeded
 python-logfire-api	succeeded
@@ -1710,10 +1720,11 @@ python-m3u8	succeeded
 python-mackup	succeeded
 python-magic	succeeded
 python-mailer	succeeded
+python-mailman-web	succeeded
 python-mailmanclient	succeeded
 python-mailmerge	succeeded
 python-makefun	succeeded
-python-mako	failed
+python-mako	succeeded
 python-manatools	succeeded
 python-manuel	succeeded
 python-mapbox-earcut	succeeded
@@ -1732,7 +1743,7 @@ python-markupsafe	succeeded
 python-marshmallow	succeeded
 python-mathics-pygments	succeeded
 python-mathics-scanner	succeeded
-python-matplotlib	failed
+python-matplotlib	succeeded
 python-matplotlib-inline	succeeded
 python-matplotlib-scalebar	failed
 python-maxminddb	succeeded
@@ -1740,7 +1751,7 @@ python-mccabe	succeeded
 python-mdit-py-plugins	succeeded
 python-mdurl	succeeded
 python-mdx_gh_links	succeeded
-python-meautility	failed
+python-meautility	succeeded
 python-mechanicalsoup	failed
 python-mediafile	succeeded
 python-meh	failed
@@ -1761,7 +1772,7 @@ python-minikerberos	succeeded
 python-minimock	succeeded
 python-mirakuru	succeeded
 python-mirrors-countme	failed
-python-missingno	failed
+python-missingno	succeeded
 python-mistune	succeeded
 python-mitogen	succeeded
 python-mkdocs-click	succeeded
@@ -1791,8 +1802,8 @@ python-more-itertools	succeeded
 python-moreorless	succeeded
 python-morphys	succeeded
 python-mozilla-django-oidc	succeeded
-python-mplcairo	failed
-python-mplcursors	failed
+python-mplcairo	succeeded
+python-mplcursors	succeeded
 python-mrtparse	succeeded
 python-msal	failed
 python-msal-extensions	failed
@@ -1847,10 +1858,10 @@ python-nh3	succeeded
 python-nibabel	succeeded
 python-nihtest	succeeded
 python-nine	succeeded
-python-nitime	failed
+python-nitime	succeeded
 python-nitrate	succeeded
 python-nitrokey	succeeded
-python-nixio	failed
+python-nixio	succeeded
 python-nkdfu	succeeded
 python-nmap	succeeded
 python-nmrglue	succeeded
@@ -1870,7 +1881,7 @@ python-num2words	succeeded
 python-numcodecs	failed
 python-numexpr	succeeded
 python-numpy-stl	succeeded
-python-numpydoc	failed
+python-numpydoc	succeeded
 python-oath	succeeded
 python-oauth	succeeded
 python-oauth2	succeeded
@@ -1902,7 +1913,7 @@ python-openstep-plist	succeeded
 python-opentelemetry-api	succeeded
 python-opentelemetry-sdk	succeeded
 python-opentelemetry-semantic-conventions	succeeded
-python-opfunu	failed
+python-opfunu	succeeded
 python-optuna	succeeded
 python-opytimark	succeeded
 python-oras	succeeded
@@ -1971,10 +1982,11 @@ python-periodictable	succeeded
 python-persist-queue	failed
 python-pexpect	succeeded
 python-pg8000	succeeded
+python-pgspecial	succeeded
 python-phonenumbers	succeeded
 python-phply	succeeded
 python-phpserialize	succeeded
-python-phyghtmap	failed
+python-phyghtmap	succeeded
 python-pickleshare	succeeded
 python-pid	succeeded
 python-pidfile	succeeded
@@ -2009,6 +2021,7 @@ python-port-for	succeeded
 python-portalocker	failed
 python-portend	succeeded
 python-posix-ipc	succeeded
+python-postorius	succeeded
 python-pox	succeeded
 python-ppft	succeeded
 python-precis_i18n	failed
@@ -2033,6 +2046,7 @@ python-prov	succeeded
 python-pskc	succeeded
 python-psutil	succeeded
 python-psycopg2	succeeded
+python-psycopg3	succeeded
 python-ptrace	succeeded
 python-ptyprocess	succeeded
 python-publicsuffix2	succeeded
@@ -2076,6 +2090,7 @@ python-pycparserext	succeeded
 python-pycryptodomex	succeeded
 python-pycurl	succeeded
 python-pycxx	succeeded
+python-pydantic	failed
 python-pydantic-core	failed
 python-pydaraja	succeeded
 python-pydata-sphinx-theme	succeeded
@@ -2089,7 +2104,7 @@ python-pydyf	succeeded
 python-pyembroidery	succeeded
 python-pyerfa	succeeded
 python-pyev	succeeded
-python-pyface	failed
+python-pyface	succeeded
 python-pyfakefs	succeeded
 python-pyfiglet	succeeded
 python-pyflame	succeeded
@@ -2130,7 +2145,7 @@ python-pylibravatar	succeeded
 python-pylons-sphinx-themes	succeeded
 python-pylsqpack	succeeded
 python-pymacaroons-pynacl	succeeded
-python-pymapvbvd	failed
+python-pymapvbvd	succeeded
 python-pymaven-patch	succeeded
 python-pymdown-extensions	succeeded
 python-pymediainfo	succeeded
@@ -2146,8 +2161,8 @@ python-pynetdicom	succeeded
 python-pyngus	succeeded
 python-pynitrokey	succeeded
 python-pynsgr	succeeded
-python-pynwb	failed
-python-pyobd	failed
+python-pynwb	succeeded
+python-pyobd	succeeded
 python-pyocr	succeeded
 python-pyogrio	succeeded
 python-pyongc	succeeded
@@ -2253,14 +2268,15 @@ python-pytest-localserver	succeeded
 python-pytest-metadata	succeeded
 python-pytest-mock	succeeded
 python-pytest-mpi	succeeded
-python-pytest-mpl	failed
+python-pytest-mpl	succeeded
 python-pytest-multihost	succeeded
 python-pytest-openfiles	succeeded
 python-pytest-ordering	succeeded
 python-pytest-param-files	succeeded
+python-pytest-postgresql	succeeded
 python-pytest-qt	failed
 python-pytest-randomly	succeeded
-python-pytest-regressions	failed
+python-pytest-regressions	succeeded
 python-pytest-relaxed	succeeded
 python-pytest-remaster	succeeded
 python-pytest-remotedata	succeeded
@@ -2299,7 +2315,7 @@ python-pyvirtualdisplay	succeeded
 python-pyvlx	failed
 python-pywayland	succeeded
 python-pywizlight	succeeded
-python-pywt	failed
+python-pywt	succeeded
 python-pyxdameraulevenshtein	succeeded
 python-pyxlsb2	succeeded
 python-pyyaml-env-tag	succeeded
@@ -2419,7 +2435,7 @@ python-scales	succeeded
 python-scantree	succeeded
 python-schema	succeeded
 python-scikit-build-core	succeeded
-python-scipy-doctest	failed
+python-scipy-doctest	succeeded
 python-scitokens	succeeded
 python-scooby	succeeded
 python-scour	succeeded
@@ -2430,7 +2446,7 @@ python-scripttest	succeeded
 python-scrypt	succeeded
 python-sdkmanager	succeeded
 python-sdnotify	succeeded
-python-seaborn	failed
+python-seaborn	succeeded
 python-secure_cookie	succeeded
 python-selenium	succeeded
 python-semantic_version	succeeded
@@ -2452,6 +2468,7 @@ python-sgmllib3k	succeeded
 python-sgp4	succeeded
 python-sh	succeeded
 python-shamir-mnemonic	succeeded
+python-shapely	succeeded
 python-shellingham	succeeded
 python-shortuuid	succeeded
 python-should_dsl	succeeded
@@ -2484,7 +2501,7 @@ python-sniffio	succeeded
 python-socksio	failed
 python-solc-ast	succeeded
 python-solcx	succeeded
-python-sortedcontainers	failed
+python-sortedcontainers	succeeded
 python-sounddevice	succeeded
 python-soundfile	succeeded
 python-soupsieve	succeeded
@@ -2503,7 +2520,7 @@ python-sphinx-copybutton	succeeded
 python-sphinx-design	succeeded
 python-sphinx-epytext	succeeded
 python-sphinx-favicon	succeeded
-python-sphinx-gallery	failed
+python-sphinx-gallery	succeeded
 python-sphinx-inline-tabs	succeeded
 python-sphinx-intl	succeeded
 python-sphinx-issues	succeeded
@@ -2552,10 +2569,10 @@ python-sphobjinv	succeeded
 python-spnego	succeeded
 python-spotipy	succeeded
 python-spur	succeeded
-python-spyking-circus	failed
+python-spyking-circus	succeeded
 python-sql	succeeded
 python-sqlacodegen	succeeded
-python-sqlalchemy	failed
+python-sqlalchemy	canceled
 python-sqlalchemy-collectd	succeeded
 python-sqlalchemy-filters	succeeded
 python-sqlalchemy1.3	succeeded
@@ -2576,7 +2593,7 @@ python-stdlib-list	succeeded
 python-stdlibs	failed
 python-stdnum	succeeded
 python-stem	succeeded
-python-steps	failed
+python-steps	succeeded
 python-stevedore	succeeded
 python-stone	succeeded
 python-straight-plugin	succeeded
@@ -2636,6 +2653,7 @@ python-three_merge	succeeded
 python-tidy	succeeded
 python-tifffile	succeeded
 python-tiktoken	succeeded
+python-tilestache	succeeded
 python-time-machine	failed
 python-timelib	succeeded
 python-timeout-decorator	succeeded
@@ -2667,7 +2685,7 @@ python-tpm2-pytss	succeeded
 python-tqdm	succeeded
 python-trailrunner	succeeded
 python-traitlets	succeeded
-python-traitsui	failed
+python-traitsui	succeeded
 python-trampoline	succeeded
 python-transaction	succeeded
 python-translationstring	succeeded
@@ -2760,7 +2778,7 @@ python-vcs-versioning	succeeded
 python-vcs2l	failed
 python-vcstool	succeeded
 python-vdf	succeeded
-python-vedo	failed
+python-vedo	succeeded
 python-venusian	succeeded
 python-verboselogs	succeeded
 python-versioneer	succeeded
@@ -2810,7 +2828,7 @@ python-wikipedia	succeeded
 python-wikitcms	succeeded
 python-willow	failed
 python-winrm	succeeded
-python-wordcloud	failed
+python-wordcloud	succeeded
 python-wrapt	succeeded
 python-wsproto	succeeded
 python-wurlitzer	succeeded
@@ -2979,7 +2997,7 @@ setroubleshoot	succeeded
 setzer	succeeded
 showtime	succeeded
 shyaml	succeeded
-shybrid	failed
+shybrid	succeeded
 sigil	succeeded
 simple-ccsm	succeeded
 sip	succeeded
@@ -2988,7 +3006,7 @@ skf	succeeded
 slingshot	succeeded
 slowloris	succeeded
 smbcmp	succeeded
-smoldyn	failed
+smoldyn	succeeded
 snapm	succeeded
 snowball	succeeded
 solaar	succeeded
@@ -3011,7 +3029,7 @@ sudo	succeeded
 sugar	succeeded
 sugar-datastore	succeeded
 sugar-toolkit-gtk3	succeeded
-sundials	failed
+sundials	succeeded
 superlu_dist	succeeded
 supervisor	succeeded
 swift-lang	failed
@@ -3107,7 +3125,7 @@ visidata	succeeded
 vit	succeeded
 volk	succeeded
 volume_key	succeeded
-vtk	failed
+vtk	succeeded
 waf	succeeded
 wafw00f	succeeded
 weechat	succeeded
